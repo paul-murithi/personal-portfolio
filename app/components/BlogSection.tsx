@@ -22,13 +22,16 @@ const BlogSection = () => {
         ? `Month ${index + 1}`
         : `Weeks ${index * PERIODS_PER_GROUP + 1}–${(index + 1) * PERIODS_PER_GROUP}`,
     );
+  const periodsPerGroup = project.periodLabels
+    ? Math.ceil(project.totalUnits / periodLabels.length)
+    : PERIODS_PER_GROUP;
 
   const getPostPeriodValue = (post: (typeof project.posts)[number]) =>
     isMonthly ? post.month : post.week;
 
   const visiblePeriods = isMonthly
     ? periodLabels.map((_, index) => index)
-    : [0, 1, 2, 3].filter((periodIndex) =>
+    : periodLabels.map((_, index) => index).filter((periodIndex) =>
         project.posts.some((post) => {
           const periodValue = getPostPeriodValue(post);
 
@@ -37,8 +40,8 @@ const BlogSection = () => {
           }
 
           return (
-            periodValue >= periodIndex * PERIODS_PER_GROUP + 1 &&
-            periodValue <= (periodIndex + 1) * PERIODS_PER_GROUP
+            periodValue >= periodIndex * periodsPerGroup + 1 &&
+            periodValue <= (periodIndex + 1) * periodsPerGroup
           );
         }),
       );
@@ -58,8 +61,8 @@ const BlogSection = () => {
           }
 
           return (
-            periodValue >= (activePeriod as number) * PERIODS_PER_GROUP + 1 &&
-            periodValue <= ((activePeriod as number) + 1) * PERIODS_PER_GROUP
+            periodValue >= (activePeriod as number) * periodsPerGroup + 1 &&
+            periodValue <= ((activePeriod as number) + 1) * periodsPerGroup
           );
         });
 
