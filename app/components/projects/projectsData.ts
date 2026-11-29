@@ -37,9 +37,9 @@ export const majorProjects: ProjectType[] = [
   {
     title: "SokoFlow",
     description: "WhatsApp-First Conversational ERP for Kenyan SMEs",
-    image: "",
-    github: "",
-    demo: "",
+    image: "/sokoflow_cover_.webp",
+    github: "https://github.com/paul-murithi/SokoFlow",
+    demo: "https://www.loom.com/share/2aff352666d24821b91cb99c7373b33b",
     tags: [
       "Python",
       "FastAPI",
@@ -57,9 +57,9 @@ export const majorProjects: ProjectType[] = [
   {
     title: "SokoFlow AI Layer",
     description: "Natural-Language Shop Analytics via WhatsApp",
-    image: "",
-    github: "",
-    demo: "",
+    image: "/sokoflow_ai_cover_1600.webp",
+    github: "https://github.com/paul-murithi/SokoFlow",
+    demo: "https://youtu.be/zE7fH347E8c",
     tags: [
       "Python",
       "LLM Function Calling",

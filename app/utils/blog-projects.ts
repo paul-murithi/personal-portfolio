@@ -276,6 +276,15 @@ export const projects: Project[] = [
         url: "https://dev.to/paulmurithi/evaluate-the-decision-not-the-prose-building-an-eval-harness-for-an-llm-backend-22gd",
         tags: ["AI", "LLM", "Python", "Evaluation", "Backend"],
       },
+      {
+        week: 6,
+        title: "The Retry Logic That Could Have Taken Down My AI Layer",
+        date: "November 25, 2026",
+        summary:
+          "Finalizing the AI layer for SokoFlow, including implementing robust retry logic to prevent system failures.",
+        url: "https://dev.to/paulmurithi/the-retry-logic-that-could-have-taken-down-my-ai-layer-234g",
+        tags: ["AI", "LLM", "Python", "Tool calling", "Backend"],
+      },
     ],
   },
 ];
